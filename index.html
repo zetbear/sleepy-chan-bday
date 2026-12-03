@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Birthday Space 💜</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="stars"></div>
+
+    <!-- NAVIGATION -->
+    <nav id="navbar">
+        <a href="#home">HOME</a>
+        <a href="#garden">MEMORIES</a>
+        <a href="#birthday">BIRTHDAY</a>
+        <a href="#letter">LETTER</a>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="section home-section">
+
+        <div class="moon">🌙</div>
+
+        <p class="small-text">✦ A little world made just for you ✦</p>
+
+        <h1>Welcome to Your<br>Sleepy chan bday special room</h1>
+
+        <p class="home-description">
+            A special little place filled with memories,
+            wishes and surprises.
+        </p>
+
+        <button class="main-button" onclick="startAdventure()">
+            LETS GO BDAY GIRL ♡
+        </button>
+
+        <div class="floating-decoration">✦</div>
+        <div class="floating-decoration">♡</div>
+        <div class="floating-decoration">✧</div>
+
+    </section>
+
+
+    <!-- MEMORIES SECTION -->
+    <section id="garden" class="section memories-section">
+
+        <p class="small-text">✧ A collection of little moments ✧</p>
+
+        <h2>Memory Garden 🌷</h2>
+
+        <p class="section-description">
+            Every picture holds a little piece of a beautiful memory.
+        </p>
+
+        <div class="memory-container">
+
+            <div class="memory-card">
+                <img src="images/memory1.jpeg" alt="Memory 1">
+                <h3>Little Moment 01</h3>
+                <p>Im the no.1 fan of your drawings 😍 ♡</p>
+            </div>
+
+            <div class="memory-card">
+                <img src="images/memory2.jpeg" alt="Memory 2">
+                <h3>Little Moment 02</h3>
+                <p>AND HOW CAN I FORGOT THE VERY FIRST ROBUX YOU GAVE ME!!!😭😭😭</p>
+            </div>
+
+            <div class="memory-card">
+                <img src="images/memory3.jpeg" alt="Memory 3">
+                <h3>Little Moment 03</h3>
+                <p>Forever to be remembered i have ur autograph safe alpha!</p>
+            </div>
+
+        </div>
+
+        <button class="main-button" onclick="goToSection('birthday')">
+            NEXT SURPRISE ✨
+        </button>
+
+    </section>
+
+
+    <!-- BIRTHDAY CAKE SECTION -->
+    <section id="birthday" class="section birthday-section">
+
+        <p class="small-text">✦ The moment we've been waiting for ✦</p>
+
+        <h2>A Birthday Wish! 🎂</h2>
+
+        <p class="section-description">
+            Make a wish, close your eyes and blow out the candles!
+        </p>
+
+        <div class="cake-container">
+
+            <div class="cake" id="cake">🎂</div>
+
+            <p class="cake-instruction" id="cakeInstruction">
+                Your birthday cake is waiting!
+            </p>
+
+            <button class="main-button" id="candleButton" onclick="blowCandles()">
+                BLOW OUT THE CANDLES ✨
+            </button>
+
+        </div>
+
+        <div class="birthday-title" id="birthdayTitle">
+
+            <h1>HAPPY BIRTHDAY!! 🎉</h1>
+
+            <p>
+                Another year of adventures, laughter and beautiful memories.
+                May your day be as wonderful as you are! You deserve all the love beautiful and i want u to have such an unforgettable birthday!!
+            </p>
+
+            <button class="main-button" onclick="goToSection('letter')">
+                ONE LAST SURPRISE 💌
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- FINAL ENVELOPE SECTION -->
+    <section id="letter" class="section letter-section">
+
+        <p class="small-text">✧ Something from my heart ✧</p>
+
+        <h2>One Last Little Surprise</h2>
+
+        <p class="section-description">
+            There's something I wanted to tell you sleepy chan.
+        </p>
+
+        <div class="final-envelope" onclick="openFinalLetter()">
+
+            <div class="envelope">💌</div>
+
+            <h3>A Letter Just For You</h3>
+
+            <p>Click to open your little surprise ♡</p>
+
+        </div>
+
+        <p class="ending-text">
+            Made with love, just for you. 💜
+        </p>
+
+    </section>
+
+
+    <!-- LETTER POPUP -->
+    <div class="letter-popup" id="finalLetterPopup">
+
+        <div class="letter-content">
+
+            <button class="close-button" onclick="closeFinalLetter()">×</button>
+
+            <div class="letter-icon">💌</div>
+
+            <h3>To Someone Special ♡</h3>
+
+            <p id="finalLetterText"></p>
+
+            <p class="letter-ending">With lots of love, zeta. 💜</p>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
